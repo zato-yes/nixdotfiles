@@ -100,7 +100,6 @@ environment.systemPackages = with pkgs; [
     grim 
     slurp 
 	sbctl
-	scrcpy 
     wl-clipboard 
 	satty
 	pkgsUnstable.steam
@@ -112,10 +111,8 @@ environment.systemPackages = with pkgs; [
 	gsettings-desktop-schemas
 	thunar
     lm_sensors 
-	input-remapper
 	dconf
 	glib
-    bibata-cursors
 	vimPlugins.cmp-nvim-lsp
     vimPlugins.nvim-cmp
     nixd
