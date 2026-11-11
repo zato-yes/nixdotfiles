@@ -20,10 +20,10 @@ in
   	./hmModules/firefox.nix
   	./hmModules/gtkTheme.nix
   	./hmModules/textfox.nix
+	./hmModules/flatpak.nix
 	./hmModules/git.nix
 	./hmModules/noctalia.nix
   ];
-
 	home.username = "dummy";
     home.homeDirectory = "/home/dummy";
     home.stateVersion = "26.05";
@@ -33,7 +33,7 @@ in
 		pictures = "${config.home.homeDirectory}/pictures";
 		desktop = null;
 		documents = null;
-		music = null;
+		music = "${config.home.homeDirectory}/music";
 		projects = null;
 		videos = null;
 		templates = null;

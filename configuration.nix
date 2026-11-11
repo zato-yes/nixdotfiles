@@ -113,6 +113,7 @@ environment.systemPackages = with pkgs; [
     lm_sensors 
 	dconf
 	glib
+	yt-dlp
 	vimPlugins.cmp-nvim-lsp
     vimPlugins.nvim-cmp
     nixd

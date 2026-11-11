@@ -24,8 +24,11 @@
 			url = "github:noctalia-dev/noctalia";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
+		nixFlatpak = {
+		url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
+		};
 	};
-    outputs = { self, nixpkgs, home-manager, nixpkgsUnstable, mangowm, lanzaboote, ...}@inputs:
+    outputs = { self, nixpkgs, home-manager, nixpkgsUnstable, mangowm, lanzaboote, nixFlatpak, ...}@inputs:
     let
 	system = "x86_64-linux";
        pkgsUnstable = import nixpkgsUnstable { inherit system; config.allowUnfree = true; };
@@ -40,6 +43,7 @@
 		./nixModules/mango.nix
 		home-manager.nixosModules.home-manager
 		mangowm.nixosModules.mango
+		nixFlatpak.nixosModules.nix-flatpak
 		lanzaboote.nixosModules.lanzaboote
 		{
 		    home-manager = {

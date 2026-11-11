@@ -1,6 +1,5 @@
 { config, lib, pkgs, ... }:
 {
-
 services = {
 	upower.enable = true;
 	thermald.enable = true;
